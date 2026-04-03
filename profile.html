@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursery Shop - My Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Nursery<span>Shop</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+                <li><a href="login.html" class="btn-nav btn-nav-outline">Logout</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>My Profile</h1>
+            <p>Manage your account and view orders</p>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="profile-section">
+        <div class="container">
+            <div class="profile-grid">
+                <!-- Sidebar -->
+                <div class="profile-sidebar">
+                    <div class="profile-avatar">R</div>
+                    <h3>Rahul Sharma</h3>
+                    <p>rahul@email.com</p>
+                    <nav class="profile-nav">
+                        <a href="#" class="active">My Details</a>
+                        <a href="#">Order History</a>
+                        <a href="#">Addresses</a>
+                        <a href="login.html" class="logout-link">Logout</a>
+                    </nav>
+                </div>
+
+                <!-- Profile Content -->
+                <div class="profile-content">
+                    <!-- Personal Info -->
+                    <h3>Personal Information</h3>
+                    <div class="info-row">
+                        <span class="label">Full Name</span>
+                        <span class="value">Rahul Sharma</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Email</span>
+                        <span class="value">rahul@email.com</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Phone</span>
+                        <span class="value">+91 98765 43210</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Address</span>
+                        <span class="value">123 Green Lane, Mumbai, India</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Member Since</span>
+                        <span class="value">January 2024</span>
+                    </div>
+
+                    <!-- Order History -->
+                    <h3 style="margin-top: 35px;">Recent Orders</h3>
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-id">Order #NS-1042</span>
+                            <span class="status delivered">Delivered</span>
+                        </div>
+                        <p class="order-items">Snake Plant x2, Succulent Combo x1</p>
+                        <p class="order-total">Total: &#8377;1,297</p>
+                    </div>
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-id">Order #NS-1038</span>
+                            <span class="status processing">Processing</span>
+                        </div>
+                        <p class="order-items">Monstera Deliciosa x1, Ceramic Pot x1</p>
+                        <p class="order-total">Total: &#8377;1,899</p>
+                    </div>
+                    <div class="order-card">
+                        <div class="order-header">
+                            <span class="order-id">Order #NS-1025</span>
+                            <span class="status delivered">Delivered</span>
+                        </div>
+                        <p class="order-items">Garden Tool Set x1, Golden Pothos x2</p>
+                        <p class="order-total">Total: &#8377;2,099</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>NurseryShop</h3>
+                    <p>Your one-stop destination for beautiful plants, seeds, and gardening accessories. Bringing nature closer to you since 2024.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">My Cart</a></li>
+                        <li><a href="profile.html">My Profile</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Indoor Plants</a></li>
+                        <li><a href="shop.html">Outdoor Plants</a></li>
+                        <li><a href="shop.html">Seeds</a></li>
+                        <li><a href="shop.html">Pots & Tools</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Email: hello@nurseryshop.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Green Street, Garden City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NurseryShop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

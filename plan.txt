@@ -1,0 +1,151 @@
+Project Description: Nursery Shop (Plant E-Commerce Website)
+📌 1. Project Overview
+
+Nursery Shop is a responsive web-based application designed to allow users to browse, search, and purchase plants online. The platform provides a smooth shopping experience for plant lovers, enabling them to explore a wide variety of indoor and outdoor plants, gardening tools, and accessories.
+
+Initially, the project will be developed using pure HTML and CSS for the frontend to focus on layout, design, and UI fundamentals.
+
+🎯 2. Objective
+
+The main goals of this project are:
+
+Build a clean and responsive UI using HTML & CSS
+Understand frontend structure (pages, layouts, navigation)
+Simulate an e-commerce experience
+Prepare the base for future integration with:
+Backend (Flask/Django)
+Database (PostgreSQL/MySQL)
+Payment Gateway
+🧑‍💻 3. Target Users
+Plant lovers 🌿
+Home gardeners 🏡
+Nursery businesses
+People interested in eco-friendly lifestyle
+🧱 4. Tech Stack (Phase 1)
+HTML5 – Structure
+CSS3 – Styling & Layout
+(Later phases)
+JavaScript (interactivity)
+Backend (Flask/Django)
+Database
+📄 5. Pages & Features
+🏠 1. Home Page
+
+Purpose: First impression & product showcase
+
+Sections:
+
+Navbar (Logo, Home, Shop, Cart, Login)
+Hero Banner (Big plant image + tagline)
+Featured Plants (cards)
+Categories (Indoor, Outdoor, Seeds, Pots)
+Footer
+🔐 2. Registration Page
+
+Purpose: Create new user account
+
+Fields:
+
+Full Name
+Email
+Password
+Confirm Password
+Submit Button
+🔑 3. Login Page
+
+Purpose: User authentication
+
+Fields:
+
+Email
+Password
+Login Button
+🛒 4. My Cart Page
+
+Purpose: Show selected products
+
+Features:
+
+Product list (image, name, price)
+Quantity
+Total price
+Remove item button
+Checkout button (UI only for now)
+👤 5. Profile Page
+
+Purpose: User details
+
+Sections:
+
+User name
+Email
+Address (static for now)
+Order history (UI only)
+🌿 6. Product Listing Page (Important)
+
+Purpose: Show all plants
+
+Features:
+
+Grid layout (cards)
+Product image
+Name
+Price
+“Add to Cart” button
+🔍 7. Product Details Page
+
+Purpose: Detailed plant info
+
+Features:
+
+Large image
+Description
+Price
+Add to cart button
+🎨 6. UI/UX Design Concept
+
+Think of a fresh, natural, green theme 🌱
+
+Colors:
+Primary: Green (#2E7D32)
+Light Green (#A5D6A7)
+Background: White / Light Cream
+Accent: Brown (#6D4C41)
+Fonts:
+Clean and modern (Poppins / Arial)
+Style:
+Soft shadows
+Rounded cards
+Minimalistic design
+📱 7. Responsiveness
+Mobile-friendly design 📱
+Tablet view 📲
+Desktop layout 💻
+
+Use:
+
+Flexbox
+CSS Grid
+Media Queries
+🔄 8. Future Enhancements (Phase 2+)
+
+Once HTML/CSS is done:
+
+Add JavaScript
+Cart functionality
+Form validation
+Add Backend:
+User authentication
+Product database
+Add:
+Payment integration
+Admin dashboard
+Search & filter
+💡 9. Key Learning Outcomes
+
+After completing this:
+
+Strong grip on HTML structure
+Advanced CSS layouts (Flexbox + Grid)
+UI design thinking
+Real-world e-commerce flow understanding

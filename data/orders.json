@@ -1,0 +1,35 @@
+[
+    {
+        "id": "NS-1042",
+        "userId": 1,
+        "items": [
+            { "productId": 1, "name": "Snake Plant", "qty": 2, "price": 499 },
+            { "productId": 4, "name": "Succulent Combo", "qty": 1, "price": 299 }
+        ],
+        "total": 1297,
+        "status": "Delivered",
+        "date": "2024-10-15"
+    },
+    {
+        "id": "NS-1038",
+        "userId": 1,
+        "items": [
+            { "productId": 3, "name": "Monstera Deliciosa", "qty": 1, "price": 699 },
+            { "productId": 12, "name": "Ceramic Pot (Large)", "qty": 1, "price": 549 }
+        ],
+        "total": 1248,
+        "status": "Processing",
+        "date": "2024-11-02"
+    },
+    {
+        "id": "NS-1025",
+        "userId": 1,
+        "items": [
+            { "productId": 11, "name": "Garden Tool Set", "qty": 1, "price": 799 },
+            { "productId": 10, "name": "Golden Pothos", "qty": 2, "price": 319 }
+        ],
+        "total": 1437,
+        "status": "Delivered",
+        "date": "2024-09-20"
+    }
+]

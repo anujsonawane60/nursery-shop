@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursery Shop - Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Nursery<span>Shop</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="login.html" class="btn-nav btn-nav-outline">Logout</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Checkout</h1>
+            <p>Complete your order</p>
+        </div>
+    </section>
+
+    <!-- Checkout Section -->
+    <section class="section">
+        <div class="container">
+            <div class="checkout-grid">
+                <!-- Left: Forms -->
+                <div class="checkout-forms">
+                    <!-- Shipping Info -->
+                    <div class="checkout-card">
+                        <h3>Shipping Information</h3>
+                        <form>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" placeholder="Rahul" value="Rahul">
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" placeholder="Sharma" value="Sharma">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Street Address</label>
+                                <input type="text" id="address" placeholder="123 Green Lane" value="123 Green Lane">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input type="text" id="city" placeholder="Mumbai" value="Mumbai">
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State</label>
+                                    <input type="text" id="state" placeholder="Maharashtra" value="Maharashtra">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="pincode">Pin Code</label>
+                                    <input type="text" id="pincode" placeholder="400001" value="400001">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" placeholder="+91 98765 43210" value="+91 98765 43210">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="checkout-card">
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option selected">
+                                <input type="radio" name="payment" value="upi" checked>
+                                <div class="payment-option-content">
+                                    <span class="payment-icon">&#128241;</span>
+                                    <div>
+                                        <strong>UPI</strong>
+                                        <p>Pay using Google Pay, PhonePe, Paytm</p>
+                                    </div>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card">
+                                <div class="payment-option-content">
+                                    <span class="payment-icon">&#128179;</span>
+                                    <div>
+                                        <strong>Credit / Debit Card</strong>
+                                        <p>Visa, Mastercard, RuPay</p>
+                                    </div>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="netbanking">
+                                <div class="payment-option-content">
+                                    <span class="payment-icon">&#127974;</span>
+                                    <div>
+                                        <strong>Net Banking</strong>
+                                        <p>All major Indian banks supported</p>
+                                    </div>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod">
+                                <div class="payment-option-content">
+                                    <span class="payment-icon">&#128176;</span>
+                                    <div>
+                                        <strong>Cash on Delivery</strong>
+                                        <p>Pay when your order arrives</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- UPI Field (shown by default) -->
+                        <div class="payment-details">
+                            <div class="form-group">
+                                <label for="upi-id">UPI ID</label>
+                                <input type="text" id="upi-id" placeholder="yourname@upi">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Order Summary -->
+                <div class="checkout-summary">
+                    <div class="checkout-card">
+                        <h3>Order Summary</h3>
+                        <div class="checkout-items">
+                            <div class="checkout-item">
+                                <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=80&h=80&fit=crop" alt="Snake Plant" class="checkout-item-img">
+                                <div class="checkout-item-details">
+                                    <p class="item-name">Snake Plant</p>
+                                    <p class="item-qty">Qty: 2</p>
+                                </div>
+                                <span class="item-price">&#8377;998</span>
+                            </div>
+                            <div class="checkout-item">
+                                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=80&h=80&fit=crop" alt="Monstera" class="checkout-item-img">
+                                <div class="checkout-item-details">
+                                    <p class="item-name">Monstera Deliciosa</p>
+                                    <p class="item-qty">Qty: 1</p>
+                                </div>
+                                <span class="item-price">&#8377;699</span>
+                            </div>
+                            <div class="checkout-item">
+                                <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?w=80&h=80&fit=crop" alt="Succulent" class="checkout-item-img">
+                                <div class="checkout-item-details">
+                                    <p class="item-name">Succulent Combo</p>
+                                    <p class="item-qty">Qty: 3</p>
+                                </div>
+                                <span class="item-price">&#8377;897</span>
+                            </div>
+                        </div>
+                        <div class="checkout-totals">
+                            <div class="summary-row">
+                                <span>Subtotal</span>
+                                <span>&#8377;2,594</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Shipping</span>
+                                <span>&#8377;49</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>GST (18%)</span>
+                                <span>&#8377;467</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total</span>
+                                <span>&#8377;3,110</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 15px;">Place Order</a>
+                        <a href="cart.html" class="btn btn-outline" style="width: 100%; text-align: center; margin-top: 10px;">Back to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>NurseryShop</h3>
+                    <p>Your one-stop destination for beautiful plants, seeds, and gardening accessories. Bringing nature closer to you since 2024.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">My Cart</a></li>
+                        <li><a href="profile.html">My Profile</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Indoor Plants</a></li>
+                        <li><a href="shop.html">Outdoor Plants</a></li>
+                        <li><a href="shop.html">Seeds</a></li>
+                        <li><a href="shop.html">Pots & Tools</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Email: hello@nurseryshop.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <p>Address: 123 Green Lane, Mumbai, India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NurseryShop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

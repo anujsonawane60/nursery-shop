@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nursery Shop - My Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Nursery<span>Shop</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html" class="active">Cart</a></li>
+                <li><a href="login.html" class="btn-nav">Login</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>My Cart</h1>
+            <p>Review your items before checkout</p>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="cart-item-info">
+                                <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=100&h=100&fit=crop" alt="Snake Plant" class="cart-item-img">
+                                <span>Snake Plant</span>
+                            </div>
+                        </td>
+                        <td>&#8377;499</td>
+                        <td><input type="number" class="qty-input" value="2" min="1" max="10"></td>
+                        <td>&#8377;998</td>
+                        <td><button class="remove-btn">&#10005;</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="cart-item-info">
+                                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=100&h=100&fit=crop" alt="Monstera" class="cart-item-img">
+                                <span>Monstera Deliciosa</span>
+                            </div>
+                        </td>
+                        <td>&#8377;699</td>
+                        <td><input type="number" class="qty-input" value="1" min="1" max="10"></td>
+                        <td>&#8377;699</td>
+                        <td><button class="remove-btn">&#10005;</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="cart-item-info">
+                                <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?w=100&h=100&fit=crop" alt="Succulent" class="cart-item-img">
+                                <span>Succulent Combo</span>
+                            </div>
+                        </td>
+                        <td>&#8377;299</td>
+                        <td><input type="number" class="qty-input" value="3" min="1" max="10"></td>
+                        <td>&#8377;897</td>
+                        <td><button class="remove-btn">&#10005;</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <div class="cart-summary-box">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>&#8377;2,594</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>&#8377;49</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>GST (18%)</span>
+                        <span>&#8377;467</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span>&#8377;3,110</span>
+                    </div>
+                    <a href="guest-redirect.html" class="btn btn-primary">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>NurseryShop</h3>
+                    <p>Your one-stop destination for beautiful plants, seeds, and gardening accessories. Bringing nature closer to you since 2024.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="cart.html">My Cart</a></li>
+                        <li><a href="profile.html">My Profile</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html">Indoor Plants</a></li>
+                        <li><a href="shop.html">Outdoor Plants</a></li>
+                        <li><a href="shop.html">Seeds</a></li>
+                        <li><a href="shop.html">Pots & Tools</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Email: hello@nurseryshop.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Green Street, Garden City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NurseryShop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

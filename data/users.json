@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "fullName": "Rahul Sharma",
+        "email": "rahul@email.com",
+        "password": "rahul123",
+        "phone": "+91 98765 43210",
+        "address": "123 Green Lane, Mumbai, India",
+        "memberSince": "January 2024"
+    },
+    {
+        "id": 2,
+        "fullName": "Priya Patel",
+        "email": "priya@email.com",
+        "password": "priya123",
+        "phone": "+91 91234 56789",
+        "address": "456 Garden Road, Delhi, India",
+        "memberSince": "March 2024"
+    }
+]
